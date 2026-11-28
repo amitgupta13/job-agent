@@ -2,13 +2,21 @@
   "name": "job-hunt-copilot",
   "version": "0.1.0",
   "private": true,
-  "workspaces": ["apps/*"],
-  "engines": { "node": ">=26.0.0" },
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=26.0.0"
+  },
   "scripts": {
     "build": "npm run build --workspaces",
     "test": "npm run test --workspace apps/api",
-    "dev:api": "npm run dev --workspace apps/api",
+    "dev": "concurrently --kill-others --names api,web --prefix-colors blue,green npm:dev:api npm:dev:web",
+    "dev:api":"npm run dev --workspace apps/api",
     "dev:web": "npm run dev --workspace apps/web",
     "migrate": "npm run migrate --workspace apps/api"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
   }
 }

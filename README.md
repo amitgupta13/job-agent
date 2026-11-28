@@ -100,9 +100,8 @@ npm install
 powershell -ExecutionPolicy Bypass -File scripts\setup-db.ps1
 npm run migrate
 
-# 5. run, in two terminals
-npm run dev:api
-npm run dev:web      # http://localhost:5173
+# 5. run the API and web app together, then open http://localhost:5173
+npm run dev          # or separately: npm run dev:api / npm run dev:web
 ```
 
 Upload a resume (try `samples/resume.txt`, a fictional person), then paste `samples/job-backend.txt`.
