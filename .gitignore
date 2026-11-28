@@ -1,0 +1,13 @@
+# personal data and secrets - never commit
+Resume.pdf
+.env
+.env.*
+!.env.example
+uploads/
+notes/
+
+# build output and dependencies
+node_modules/
+dist/
+coverage/
+*.log

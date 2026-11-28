@@ -1,0 +1,11 @@
+Northwind Example Labs (fictional) is hiring a Senior Backend Engineer.
+
+What you need:
+- 4+ years of experience with Node.js
+- Strong PostgreSQL skills
+- Experience building REST APIs with NestJS
+- Hands-on Kubernetes in production
+
+Nice to have:
+- Redis or another queueing system
+- GraphQL

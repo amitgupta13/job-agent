@@ -1,0 +1,24 @@
+Riya Sample (fictional person, for demo only)
+Full Stack Developer
+
+Summary
+Full stack developer with 5 years of experience building web applications for logistics and retail products.
+
+Skills
+- Backend: Node.js, NestJS, Express, REST APIs, TypeScript
+- Frontend: React, HTML, CSS
+- Databases: PostgreSQL, Redis
+- Tooling: Docker, GitHub Actions
+
+Experience
+Software Developer, Example Logistics (2023 - present)
+- Built a shipment tracking API in NestJS and PostgreSQL serving the web dashboard.
+- Introduced background job processing with Redis queues to send delivery notifications.
+- Containerised services with Docker and set up CI pipelines in GitHub Actions.
+
+Web Developer, Sample Retail Co (2021 - 2023)
+- Developed product catalogue and checkout screens in React.
+- Wrote Express REST APIs for orders and inventory.
+
+Education
+B.Tech in Computer Science, 2021
