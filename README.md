@@ -81,8 +81,36 @@ and LangGraph checkpoints, so a paused or failed run continues where it stopped.
 
 ## Setup (Windows)
 
-Needs Node.js 26+, PostgreSQL 19, Git, [Ollama](https://ollama.com) and Visual Studio Build Tools with C++.
-Tested on a 12 GB NVIDIA laptop GPU. The first model call can take over a minute while the model loads.
+### Prerequisites
+
+| Install | Notes |
+|---|---|
+| [Node.js](https://nodejs.org/en/download) 26 or newer | Includes npm |
+| [PostgreSQL](https://www.postgresql.org/download/windows/) 19 | Running, with a superuser login (default `postgres`) to create the database and enable pgvector |
+| [Git](https://git-scm.com/downloads/win) | Used to clone this repository and the pgvector source |
+| [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/) | Select the C++ workload; needed to compile pgvector |
+| [Ollama](https://ollama.com/download) | Running locally |
+
+pgvector is not downloaded separately: step 1 below builds and installs it.
+
+Tested on a 12 GB NVIDIA laptop GPU only; weaker hardware is untested and will likely be slower.
+The first model call can take over a minute while the model loads.
+
+### Non-default install paths
+
+The scripts assume PostgreSQL 19 in `C:\Program Files\PostgreSQL\19` and Build Tools version 18.
+If yours differ, set these before step 1 (adjust the paths):
+
+```powershell
+$env:PGROOT = 'D:\PostgreSQL\19'
+$env:VCVARS = 'D:\BuildTools\VC\Auxiliary\Build\vcvars64.bat'
+```
+
+For step 4, pass the PostgreSQL `bin` folder: add `-PgBin 'D:\PostgreSQL\19\bin'` to the `setup-db.ps1` command.
+
+### Steps
+
+Run these from the repository folder.
 
 ```powershell
 # 1. pgvector (administrator terminal)
