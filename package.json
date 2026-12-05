@@ -17,6 +17,6 @@
     "migrate": "npm run migrate --workspace apps/api"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7"
+    "concurrently": "^10.1.0"
   }
 }
